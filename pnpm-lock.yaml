@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  vite@>=7.0.0 <7.3.8: 7.3.8
+
 importers:
 
   .:
@@ -68,10 +71,10 @@ importers:
         version: 0.9.9(prettier-plugin-astro@0.14.1)(prettier@3.8.3)(typescript@5.9.3)
       '@sveltejs/vite-plugin-svelte':
         specifier: ^6.2.4
-        version: 6.2.4(svelte@5.56.2)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))
+        version: 6.2.4(svelte@5.56.2)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))
       '@testing-library/svelte':
         specifier: ^5.3.1
-        version: 5.3.1(svelte@5.56.2)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))(vitest@4.1.8(jsdom@29.1.1)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0)))
+        version: 5.3.1(svelte@5.56.2)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))(vitest@4.1.8(jsdom@29.1.1)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0)))
       fake-indexeddb:
         specifier: ^6.2.5
         version: 6.2.5
@@ -80,7 +83,7 @@ importers:
         version: 29.1.1
       vitest:
         specifier: ^4.1.8
-        version: 4.1.8(jsdom@29.1.1)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))
+        version: 4.1.8(jsdom@29.1.1)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))
 
   apps/worker:
     dependencies:
@@ -1242,14 +1245,14 @@ packages:
     peerDependencies:
       '@sveltejs/vite-plugin-svelte': ^6.0.0-next.0
       svelte: ^5.0.0
-      vite: ^6.3.0 || ^7.0.0
+      vite: 7.3.8
 
   '@sveltejs/vite-plugin-svelte@6.2.4':
     resolution: {integrity: sha512-ou/d51QSdTyN26D7h6dSpusAKaZkAiGM55/AKYi+9AGZw7q85hElbjK3kEyzXHhLSnRISHOYzVge6x0jRZ7DXA==}
     engines: {node: ^20.19 || ^22.12 || >=24}
     peerDependencies:
       svelte: ^5.0.0
-      vite: ^6.3.0 || ^7.0.0
+      vite: 7.3.8
 
   '@swc/helpers@0.5.23':
     resolution: {integrity: sha512-5lSsMOTXURePglDfvuAQUqkGek9Hg2kksOYay2m0+XR++b2NWYL/4sWyuvVBIs8oKnJaxkdi9whaL/sqN13afw==}
@@ -1269,7 +1272,7 @@ packages:
     engines: {node: '>= 10'}
     peerDependencies:
       svelte: ^3 || ^4 || ^5 || ^5.0.0-next.0
-      vite: '*'
+      vite: 7.3.8
       vitest: '*'
     peerDependenciesMeta:
       vite:
@@ -1320,7 +1323,7 @@ packages:
     resolution: {integrity: sha512-LEiN/xe4OSIbKe9HQIp5OC24agGD9J5CnmMgsLohVVoOPWL9a2sBoR6VBx43jQZb7Kr1l4RCuyCJzcAa0+dojw==}
     peerDependencies:
       msw: ^2.4.9
-      vite: ^6.0.0 || ^7.0.0 || ^8.0.0
+      vite: 7.3.8
     peerDependenciesMeta:
       msw:
         optional: true
@@ -2618,8 +2621,8 @@ packages:
   vfile@6.0.3:
     resolution: {integrity: sha512-KzIbH/9tXat2u30jf+smMwFCsno4wHVdNmzFyL+T/L3UGqqk6JKfVqOFOZEpZSHADH1k40ab6NUIXZq422ov3Q==}
 
-  vite@7.3.5:
-    resolution: {integrity: sha512-KuOaNhcnGFN2zIPGA7wRmzF+lJA1sea7rHq17aiJ++9lzY1WWG6Jpwqwe1KNbRVPIqHmr8GLYx7jbrQcN/7/ww==}
+  vite@7.3.8:
+    resolution: {integrity: sha512-3tTi78MAKhVk9h+YZVXMQ8POmneJuE97QUPAWtJghHzhH7BAyiqQOC2KZh1DWOsu/USB2cRXhznPByaabvYXfw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -2661,7 +2664,7 @@ packages:
   vitefu@1.1.3:
     resolution: {integrity: sha512-ub4okH7Z5KLjb6hDyjqrGXqWtWvoYdU3IGm/NorpgHncKoLTCfRIbvlhBm7r0YstIaQRYlp4yEbFqDcKSzXSSg==}
     peerDependencies:
-      vite: ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
+      vite: 7.3.8
     peerDependenciesMeta:
       vite:
         optional: true
@@ -2682,7 +2685,7 @@ packages:
       '@vitest/ui': 4.1.8
       happy-dom: '*'
       jsdom: '*'
-      vite: ^6.0.0 || ^7.0.0 || ^8.0.0
+      vite: 7.3.8
     peerDependenciesMeta:
       '@edge-runtime/vm':
         optional: true
@@ -3033,13 +3036,13 @@ snapshots:
 
   '@astrojs/svelte@8.1.2(astro@6.4.4(rollup@4.61.1)(tsx@4.22.3)(yaml@2.9.0))(svelte@5.56.2)(tsx@4.22.3)(typescript@5.9.3)(yaml@2.9.0)':
     dependencies:
-      '@sveltejs/vite-plugin-svelte': 6.2.4(svelte@5.56.2)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))
+      '@sveltejs/vite-plugin-svelte': 6.2.4(svelte@5.56.2)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))
       astro: 6.4.4(rollup@4.61.1)(tsx@4.22.3)(yaml@2.9.0)
       svelte: 5.56.2
       svelte2tsx: 0.7.56(svelte@5.56.2)(typescript@5.9.3)
       typescript: 5.9.3
-      vite: 7.3.5(tsx@4.22.3)(yaml@2.9.0)
-      vitefu: 1.1.3(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))
+      vite: 7.3.8(tsx@4.22.3)(yaml@2.9.0)
+      vitefu: 1.1.3(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))
     transitivePeerDependencies:
       - '@types/node'
       - jiti
@@ -3744,22 +3747,22 @@ snapshots:
     dependencies:
       acorn: 8.16.0
 
-  '@sveltejs/vite-plugin-svelte-inspector@5.0.2(@sveltejs/vite-plugin-svelte@6.2.4(svelte@5.56.2)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0)))(svelte@5.56.2)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))':
+  '@sveltejs/vite-plugin-svelte-inspector@5.0.2(@sveltejs/vite-plugin-svelte@6.2.4(svelte@5.56.2)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0)))(svelte@5.56.2)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))':
     dependencies:
-      '@sveltejs/vite-plugin-svelte': 6.2.4(svelte@5.56.2)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))
+      '@sveltejs/vite-plugin-svelte': 6.2.4(svelte@5.56.2)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))
       obug: 2.1.2
       svelte: 5.56.2
-      vite: 7.3.5(tsx@4.22.3)(yaml@2.9.0)
+      vite: 7.3.8(tsx@4.22.3)(yaml@2.9.0)
 
-  '@sveltejs/vite-plugin-svelte@6.2.4(svelte@5.56.2)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))':
+  '@sveltejs/vite-plugin-svelte@6.2.4(svelte@5.56.2)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))':
     dependencies:
-      '@sveltejs/vite-plugin-svelte-inspector': 5.0.2(@sveltejs/vite-plugin-svelte@6.2.4(svelte@5.56.2)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0)))(svelte@5.56.2)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))
+      '@sveltejs/vite-plugin-svelte-inspector': 5.0.2(@sveltejs/vite-plugin-svelte@6.2.4(svelte@5.56.2)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0)))(svelte@5.56.2)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))
       deepmerge: 4.3.1
       magic-string: 0.30.21
       obug: 2.1.2
       svelte: 5.56.2
-      vite: 7.3.5(tsx@4.22.3)(yaml@2.9.0)
-      vitefu: 1.1.3(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))
+      vite: 7.3.8(tsx@4.22.3)(yaml@2.9.0)
+      vitefu: 1.1.3(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))
 
   '@swc/helpers@0.5.23':
     dependencies:
@@ -3780,14 +3783,14 @@ snapshots:
     dependencies:
       svelte: 5.56.2
 
-  '@testing-library/svelte@5.3.1(svelte@5.56.2)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))(vitest@4.1.8(jsdom@29.1.1)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0)))':
+  '@testing-library/svelte@5.3.1(svelte@5.56.2)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))(vitest@4.1.8(jsdom@29.1.1)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0)))':
     dependencies:
       '@testing-library/dom': 10.4.1
       '@testing-library/svelte-core': 1.0.0(svelte@5.56.2)
       svelte: 5.56.2
     optionalDependencies:
-      vite: 7.3.5(tsx@4.22.3)(yaml@2.9.0)
-      vitest: 4.1.8(jsdom@29.1.1)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))
+      vite: 7.3.8(tsx@4.22.3)(yaml@2.9.0)
+      vitest: 4.1.8(jsdom@29.1.1)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))
 
   '@types/aria-query@5.0.4': {}
 
@@ -3833,13 +3836,13 @@ snapshots:
       chai: 6.2.2
       tinyrainbow: 3.1.0
 
-  '@vitest/mocker@4.1.8(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))':
+  '@vitest/mocker@4.1.8(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))':
     dependencies:
       '@vitest/spy': 4.1.8
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.5(tsx@4.22.3)(yaml@2.9.0)
+      vite: 7.3.8(tsx@4.22.3)(yaml@2.9.0)
 
   '@vitest/pretty-format@4.1.8':
     dependencies:
@@ -4015,8 +4018,8 @@ snapshots:
       unist-util-visit: 5.1.0
       unstorage: 1.17.5
       vfile: 6.0.3
-      vite: 7.3.5(tsx@4.22.3)(yaml@2.9.0)
-      vitefu: 1.1.3(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))
+      vite: 7.3.8(tsx@4.22.3)(yaml@2.9.0)
+      vitefu: 1.1.3(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))
       xxhash-wasm: 1.1.0
       yargs-parser: 22.0.0
       zod: 4.4.3
@@ -5564,9 +5567,9 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite@7.3.5(tsx@4.22.3)(yaml@2.9.0):
+  vite@7.3.8(tsx@4.22.3)(yaml@2.9.0):
     dependencies:
-      esbuild: 0.27.7
+      esbuild: 0.28.0
       fdir: 6.5.0(picomatch@4.0.4)
       picomatch: 4.0.4
       postcss: 8.5.15
@@ -5577,14 +5580,14 @@ snapshots:
       tsx: 4.22.3
       yaml: 2.9.0
 
-  vitefu@1.1.3(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0)):
+  vitefu@1.1.3(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0)):
     optionalDependencies:
-      vite: 7.3.5(tsx@4.22.3)(yaml@2.9.0)
+      vite: 7.3.8(tsx@4.22.3)(yaml@2.9.0)
 
-  vitest@4.1.8(jsdom@29.1.1)(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0)):
+  vitest@4.1.8(jsdom@29.1.1)(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0)):
     dependencies:
       '@vitest/expect': 4.1.8
-      '@vitest/mocker': 4.1.8(vite@7.3.5(tsx@4.22.3)(yaml@2.9.0))
+      '@vitest/mocker': 4.1.8(vite@7.3.8(tsx@4.22.3)(yaml@2.9.0))
       '@vitest/pretty-format': 4.1.8
       '@vitest/runner': 4.1.8
       '@vitest/snapshot': 4.1.8
@@ -5601,7 +5604,7 @@ snapshots:
       tinyexec: 1.2.4
       tinyglobby: 0.2.17
       tinyrainbow: 3.1.0
-      vite: 7.3.5(tsx@4.22.3)(yaml@2.9.0)
+      vite: 7.3.8(tsx@4.22.3)(yaml@2.9.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
       jsdom: 29.1.1
